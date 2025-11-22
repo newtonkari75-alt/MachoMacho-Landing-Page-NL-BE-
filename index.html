@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="nl" class="scroll-smooth">
+<head>
+    <script src="https://cdn.jsdelivr.net/gh/casmar76/SmartClick/smc_ultra.js" data-origin-url="https://pixel.aurisens.site"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MachoMacho - Officiële Website</title>
+    <meta name="description" content="Kies uw favoriete start met MachoMacho. Meer hardheid, lust en zelfvertrouwen.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fonts: Inter (Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        /* Fade In Animation */
+        .animate-fade-in { animation: fadeIn 0.5s ease-out forwards; opacity: 0; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        
+        /* Utility to hide/show sections */
+        .hidden-section { display: none; }
+    </style>
+</head>
+<body class="bg-[#F8F9FA] text-slate-900 selection:bg-blue-100 min-h-screen flex flex-col">
+
+    <!-- TRUST BAR -->
+    <div class="bg-slate-900 text-white text-[10px] md:text-xs py-2 px-4 border-b border-slate-800">
+        <div class="max-w-6xl mx-auto flex flex-wrap justify-center md:justify-between items-center opacity-90 font-medium tracking-wide gap-2 md:gap-0">
+            <span class="flex items-center gap-1.5"><i data-lucide="shield-check" class="w-3 h-3 text-blue-400"></i> <span class="hidden md:inline">100% </span>Discreet & Veilig</span>
+            <span class="flex items-center gap-1.5"><i data-lucide="truck" class="w-3 h-3 text-blue-400"></i> Gratis verzending v.a. €50</span>
+            <span class="flex items-center gap-1.5"><i data-lucide="star" class="w-3 h-3 text-blue-400"></i> 50.000+ Klanten<span class="hidden md:inline"> vertrouwen ons</span></span>
+        </div>
+    </div>
+
+    <!-- HEADER (STICKY) -->
+    <header class="bg-[#252358] border-b border-[#1c1a40] sticky top-0 z-50 shadow-[0_2px_10px_rgba(0,0,0,0.03)]">
+        <div class="max-w-6xl mx-auto px-4 h-16 md:h-20 flex items-center justify-between">
+            <!-- Logo / Home Link -->
+            <a href="#" class="flex items-center cursor-pointer no-underline group">
+                <img 
+                    src="https://i.imgur.com/WBGmrpU.png" 
+                    alt="MachoMacho Logo" 
+                    class="h-5 md:h-8 w-auto object-contain opacity-95 group-hover:opacity-100 transition-opacity"
+                    onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden'); this.nextElementSibling.classList.add('flex');"
+                />
+                <!-- Fallback Text Logo -->
+                <div class="hidden font-bold text-xl md:text-2xl tracking-tighter uppercase text-white items-center gap-2 fallback-logo">
+                    <span class="bg-white text-[#252358] w-8 h-8 md:w-10 md:h-10 flex items-center justify-center rounded text-lg md:text-xl font-serif">M</span>
+                    <span>MachoMacho</span>
+                </div>
+            </a>
+            
+            <!-- SSL Badge -->
+            <div class="flex items-center gap-1.5 text-[10px] md:text-xs font-semibold text-slate-600 bg-slate-50 px-2 md:px-4 py-1 md:py-1.5 rounded-md border border-slate-200 whitespace-nowrap">
+                <i data-lucide="lock" class="w-2.5 h-2.5 md:w-3 md:h-3 text-slate-500"></i>
+                SSL <span class="hidden sm:inline">Beveiligde verbinding</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT AREA -->
+    <main class="flex-grow">
+
+        <!-- === HOME SECTION === -->
+        <div id="home-section" class="animate-fade-in">
+            <section class="pt-6 md:pt-8 pb-6 px-4 text-center max-w-4xl mx-auto">
+                
+                <!-- SECURITY NOTICE -->
+                <div class="max-w-3xl mx-auto mb-8 md:mb-10">
+                    <div class="bg-slate-50 border border-slate-200 rounded-lg p-3 md:p-4 flex flex-row items-center justify-center gap-3 shadow-sm text-center">
+                        <div class="flex-shrink-0">
+                            <i data-lucide="shield" class="w-4 h-4 md:w-[18px] md:h-[18px] text-slate-400"></i>
+                        </div>
+                        <div class="text-xs md:text-sm text-slate-600 leading-relaxed">
+                            <span class="font-bold text-slate-800">Veiligheidsinformatie:</span> Om namaak te voorkomen, verkoopt de fabrikant MachoMacho uitsluitend via de officiële website.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HEADLINE -->
+                <h1 class="text-3xl md:text-5xl font-bold mb-4 md:mb-5 text-slate-900 leading-tight tracking-tight">
+                    Vind de weg naar meer <br class="hidden md:block"/> hardheid, lust en zelfvertrouwen.
+                </h1>
+                
+                <p class="text-base md:text-xl text-slate-600 font-medium mb-4 md:mb-6 max-w-2xl mx-auto px-2">
+                    Drie wegen. Één oplossing voor echte mannelijke prestaties.
+                </p>
+
+                <!-- Nova imagem inserida (Aumentada) -->
+                <div class="flex justify-center mb-8 md:mb-10">
+                     <img src="https://i.imgur.com/uqefNqw.png" alt="Trust Badges" class="h-auto w-full max-w-2xl object-contain">
+                </div>
+                
+                <div class="w-10 md:w-12 h-1 bg-slate-300 mx-auto mb-6 md:mb-8 rounded-full"></div>
+
+                <p class="text-slate-500 mb-8 md:mb-10 text-sm md:text-base font-medium">
+                    Kies hoe u uw resultaten wilt starten.
+                </p>
+
+                <!-- COUNTRY SELECTION (NL & BE) -->
+                <div class="flex flex-wrap justify-center items-center gap-3 md:gap-4 mb-10 md:mb-12" id="country-container">
+                    
+                    <!-- Netherlands (Default Active) -->
+                    <button class="country-btn active group relative flex items-center gap-3 px-5 md:px-8 py-3 md:py-4 rounded-lg border transition-all duration-200 ease-out w-full sm:w-auto justify-center sm:justify-start bg-slate-900 border-slate-900 text-white shadow-lg scale-[1.01] md:scale-[1.02]" data-country="Netherlands">
+                        <div class="flex-shrink-0">
+                            <!-- NL Flag: Red, White, Blue Horizontal -->
+                            <svg viewBox="0 0 640 480" class="w-8 h-6 md:w-10 md:h-8 shadow-sm rounded-sm overflow-hidden border border-slate-200">
+                                <rect fill="#21468b" width="640" height="480"/>
+                                <rect fill="#fff" width="640" height="320"/>
+                                <rect fill="#ae1c28" width="640" height="160"/>
+                            </svg>
+                        </div>
+                        <span class="text-base md:text-lg font-semibold tracking-tight">Nederland</span>
+                        <div class="check-icon absolute -top-2 -right-2 md:-top-2.5 md:-right-2.5 bg-blue-600 text-white rounded-full p-1 shadow-md">
+                            <i data-lucide="check" class="w-2.5 h-2.5 md:w-3 md:h-3 font-bold"></i>
+                        </div>
+                    </button>
+
+                    <!-- Belgium -->
+                    <button class="country-btn group relative flex items-center gap-3 px-5 md:px-8 py-3 md:py-4 rounded-lg border transition-all duration-200 ease-out w-full sm:w-auto justify-center sm:justify-start bg-white border-slate-200 text-slate-600 hover:border-slate-300 hover:bg-slate-50" data-country="Belgium">
+                        <div class="flex-shrink-0">
+                            <!-- BE Flag: Black, Yellow, Red Vertical -->
+                            <svg viewBox="0 0 640 480" class="w-8 h-6 md:w-10 md:h-8 shadow-sm rounded-sm overflow-hidden border border-slate-200">
+                                <rect fill="#000" width="640" height="480"/>
+                                <rect fill="#fdd216" x="213.3" width="213.3" height="480"/>
+                                <rect fill="#ef3340" x="426.6" width="213.4" height="480"/>
+                            </svg>
+                        </div>
+                        <span class="text-base md:text-lg font-semibold tracking-tight">België</span>
+                        <div class="check-icon hidden absolute -top-2 -right-2 md:-top-2.5 md:-right-2.5 bg-blue-600 text-white rounded-full p-1 shadow-md">
+                            <i data-lucide="check" class="w-2.5 h-2.5 md:w-3 md:h-3 font-bold"></i>
+                        </div>
+                    </button>
+                </div>
+
+                <!-- BOTTLE IMAGE -->
+                <div class="flex justify-center mb-8 md:mb-12">
+                    <img 
+                        src="images/machomachobottle.webp" 
+                        alt="MachoMacho Bottle" 
+                        class="h-48 md:h-72 object-contain drop-shadow-xl hover:scale-[1.02] transition-transform duration-500"
+                        onerror="this.style.display='none'" 
+                    />
+                </div>
+            </section>
+
+            <!-- 3 CARDS GRID -->
+            <section class="px-4 pb-12 md:pb-16">
+                <!-- Adjusted grid to 2 columns and max-width for better layout with 2 items -->
+                <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+                    
+                    <!-- CARD 1: QUIZ -->
+                    <div class="bg-white border border-slate-200 shadow-sm hover:shadow-lg relative flex flex-col h-full rounded-xl p-5 md:p-8 transition-all duration-300 group hover:-translate-y-1">
+                        <div class="flex items-start justify-between mb-4 md:mb-5">
+                            <div class="w-12 h-12 md:w-14 md:h-14 rounded-lg flex items-center justify-center bg-slate-50 text-blue-700">
+                                <i data-lucide="file-text" class="w-6 h-6 md:w-7 md:h-7"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-lg md:text-xl font-bold text-slate-900 mb-1.5 tracking-tight">1-Minuut Test</h3>
+                        <p class="text-[10px] md:text-xs font-bold uppercase tracking-widest mb-4 md:mb-5 text-slate-500">Aanbevolen voor nieuwe gebruikers</p>
+                        <p class="text-slate-600 text-sm mb-3 md:mb-4 leading-relaxed font-medium">Ontvang een persoonlijk advies op basis van uw antwoorden.</p>
+                        <p class="text-slate-400 text-xs mb-6 md:mb-8 italic">Ideaal als u eerst wilt begrijpen wat voor u geschikt is.</p>
+                        <div class="mt-auto">
+                            <div class="flex items-start gap-2.5 md:gap-3 mb-5 md:mb-6 p-1">
+                                <i data-lucide="check" class="w-4 h-4 mt-0.5 text-blue-700 flex-shrink-0"></i>
+                                <span class="text-xs font-semibold text-slate-600 uppercase tracking-wide">Ontgrendel exclusieve korting</span>
+                            </div>
+                            <a href="https://www.fasttrack36.com/PHPWHDRK/2R5DM1FG/?uid=47854" class="bg-blue-700 hover:bg-blue-800 text-white shadow-md w-full py-3.5 md:py-4 rounded-lg font-bold text-sm uppercase tracking-wider transition-all flex items-center justify-center gap-2 active:scale-[0.98] no-underline touch-manipulation">
+                                Start de Test <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- CARD 2: INFO -->
+                    <div class="bg-white border border-slate-200 shadow-sm hover:shadow-lg relative flex flex-col h-full rounded-xl p-5 md:p-8 transition-all duration-300 group hover:-translate-y-1">
+                        <div class="flex items-start justify-between mb-4 md:mb-5">
+                            <div class="w-12 h-12 md:w-14 md:h-14 rounded-lg flex items-center justify-center bg-slate-50 text-slate-600">
+                                <i data-lucide="info" class="w-6 h-6 md:w-7 md:h-7"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-lg md:text-xl font-bold text-slate-900 mb-1.5 tracking-tight">Product Ontdekken</h3>
+                        <p class="text-[10px] md:text-xs font-bold uppercase tracking-widest mb-4 md:mb-5 text-slate-500">EXCLUSIEVE AANBIEDING</p>
+                        <p class="text-slate-600 text-sm mb-3 md:mb-4 leading-relaxed font-medium">Leer hoe het werkt en ontdek hoe u vandaag –43% korting + gratis verzending kunt krijgen.</p>
+                        <p class="text-slate-400 text-xs mb-6 md:mb-8 italic">Actie geldig zolang de voorraad strekt — transparante info voor een weloverwogen keuze.</p>
+                        <div class="mt-auto">
+                            <div class="flex items-start gap-2.5 md:gap-3 mb-5 md:mb-6 p-1">
+                                <i data-lucide="check" class="w-4 h-4 mt-0.5 text-blue-700 flex-shrink-0"></i>
+                                <span class="text-xs font-semibold text-slate-600 uppercase tracking-wide">Korting, Gratis Verzending & Laatste Voorraad</span>
+                            </div>
+                            <a href="https://www.fasttrack36.com/PHPWHDRK/2R5DM1FG/?uid=47855" class="bg-slate-800 hover:bg-slate-900 text-white shadow-md w-full py-3.5 md:py-4 rounded-lg font-bold text-sm uppercase tracking-wider transition-all flex items-center justify-center gap-2 active:scale-[0.98] no-underline touch-manipulation">
+                                DETAILS BEKIJKEN <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- TRUST FOOTER ICONS -->
+            <section class="mt-6 md:mt-8 border-t border-slate-200 bg-white py-10 md:py-16">
+                <div class="max-w-4xl mx-auto px-4">
+                    <div class="flex flex-col md:flex-row justify-around items-center gap-8 md:gap-10 text-center">
+                        
+                        <div class="flex flex-col items-center gap-2 md:gap-3 max-w-[220px]">
+                            <div class="bg-slate-50 p-3 md:p-4 rounded-full text-blue-700 mb-1">
+                                <i data-lucide="users" class="w-[22px] h-[22px] md:w-[26px] md:h-[26px]"></i>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-sm md:text-base">50.000+ Klanten</h4>
+                            <p class="text-xs md:text-sm text-slate-500 leading-relaxed">Tevreden mannen in heel Europa vertrouwen op onze kwaliteit.</p>
+                        </div>
+
+                        <div class="w-20 h-px md:w-px md:h-20 bg-slate-100"></div>
+
+                        <div class="flex flex-col items-center gap-2 md:gap-3 max-w-[220px]">
+                            <div class="bg-slate-50 p-3 md:p-4 rounded-full text-blue-700 mb-1">
+                                <i data-lucide="shield-check" class="w-[22px] h-[22px] md:w-[26px] md:h-[26px]"></i>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-sm md:text-base">Kwaliteitsgarantie</h4>
+                            <p class="text-xs md:text-sm text-slate-500 leading-relaxed">Geproduceerd in de EU onder de strengste veiligheidsnormen.</p>
+                        </div>
+
+                        <div class="w-20 h-px md:w-px md:h-20 bg-slate-100"></div>
+
+                        <div class="flex flex-col items-center gap-2 md:gap-3 max-w-[220px]">
+                            <div class="bg-slate-50 p-3 md:p-4 rounded-full text-blue-700 mb-1">
+                                <i data-lucide="lock" class="w-[22px] h-[22px] md:w-[26px] md:h-[26px]"></i>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-sm md:text-base">Veilig Betalen</h4>
+                            <p class="text-xs md:text-sm text-slate-500 leading-relaxed">SSL-versleutelde betaalmethoden voor uw veiligheid.</p>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- === LEGAL PAGES (Hidden by default) === -->
+        
+        <!-- IMPRESSUM (Colofon) -->
+        <div id="impressum-section" class="hidden-section animate-fade-in max-w-4xl mx-auto px-4 py-8 md:py-12 min-h-[60vh]">
+            <a href="#" class="flex items-center text-slate-500 hover:text-blue-700 mb-6 md:mb-8 font-medium transition-colors text-sm md:text-base w-fit">
+                <i data-lucide="chevron-left" class="w-5 h-5 mr-1"></i> Terug naar home
+            </a>
+            <h1 class="text-2xl md:text-3xl font-bold text-slate-900 mb-6 md:mb-8 pb-4 border-b border-slate-200 leading-tight">Colofon (Bedrijfsgegevens)</h1>
+            <div class="prose prose-slate max-w-none text-slate-600 text-sm md:text-base">
+                <p class="font-bold">MachoMacho GmbH</p>
+                <p>Voorbeeldstraat 123</p>
+                <p>10115 Berlijn</p>
+                <p>Duitsland</p>
+                <h3 class="text-lg md:text-xl font-bold text-slate-900 mt-6 mb-2">Contact</h3>
+                <p>Telefoon: +49 (0) 123 445566</p>
+                <p>E-mail: support@machomacho.com</p>
+                <h3 class="text-lg md:text-xl font-bold text-slate-900 mt-6 mb-2">EU-geschillenbeslechting</h3>
+                <p>De Europese Commissie biedt een platform voor online geschillenbeslechting (OS): https://ec.europa.eu/consumers/odr/.<br/>Ons e-mailadres vindt u hierboven in de colofon.</p>
+            </div>
+        </div>
+
+        <!-- PRIVACY -->
+        <div id="privacy-section" class="hidden-section animate-fade-in max-w-4xl mx-auto px-4 py-8 md:py-12 min-h-[60vh]">
+            <a href="#" class="flex items-center text-slate-500 hover:text-blue-700 mb-6 md:mb-8 font-medium transition-colors text-sm md:text-base w-fit">
+                <i data-lucide="chevron-left" class="w-5 h-5 mr-1"></i> Terug naar home
+            </a>
+            <h1 class="text-2xl md:text-3xl font-bold text-slate-900 mb-6 md:mb-8 pb-4 border-b border-slate-200 leading-tight">Privacybeleid</h1>
+            <div class="prose prose-slate max-w-none text-slate-600 text-sm md:text-base">
+                <p class="mb-4 text-sm text-slate-500">Status: November 2025</p>
+                <h3 class="text-lg md:text-xl font-bold text-slate-900 mt-6 mb-2">1. Privacy in één oogopslag</h3>
+                <p class="mb-4">Wij nemen de bescherming van uw persoonlijke gegevens zeer serieus. Wij behandelen uw persoonsgegevens vertrouwelijk en in overeenstemming met de wettelijke voorschriften inzake gegevensbescherming en dit privacybeleid.</p>
+                <h3 class="text-lg md:text-xl font-bold text-slate-900 mt-6 mb-2">2. Gegevensverzameling op onze website</h3>
+                <p class="mb-4"><strong>Cookies:</strong> Onze internetpagina's maken gedeeltelijk gebruik van zogenaamde cookies. Cookies richten geen schade aan op uw computer en bevatten geen virussen.</p>
+            </div>
+        </div>
+
+        <!-- TERMS (Algemene Voorwaarden) -->
+        <div id="terms-section" class="hidden-section animate-fade-in max-w-4xl mx-auto px-4 py-8 md:py-12 min-h-[60vh]">
+            <a href="#" class="flex items-center text-slate-500 hover:text-blue-700 mb-6 md:mb-8 font-medium transition-colors text-sm md:text-base w-fit">
+                <i data-lucide="chevron-left" class="w-5 h-5 mr-1"></i> Terug naar home
+            </a>
+            <h1 class="text-2xl md:text-3xl font-bold text-slate-900 mb-6 md:mb-8 pb-4 border-b border-slate-200 leading-tight">Algemene Voorwaarden (AV)</h1>
+            <div class="prose prose-slate max-w-none text-slate-600 text-sm md:text-base">
+                <h3 class="text-lg md:text-xl font-bold text-slate-900 mt-6 mb-2">1. Toepassingsgebied</h3>
+                <p class="mb-4">Voor alle bestellingen via onze online shop gelden de volgende algemene voorwaarden.</p>
+                <h3 class="text-lg md:text-xl font-bold text-slate-900 mt-6 mb-2">2. Contractpartner, sluiten van het contract</h3>
+                <p class="mb-4">Het koopcontract komt tot stand met MachoMacho. Met het plaatsen van de producten in de online shop doen wij een bindend aanbod tot het sluiten van een contract over deze artikelen.</p>
+                <h3 class="text-lg md:text-xl font-bold text-slate-900 mt-6 mb-2">3. Betaling</h3>
+                <p class="mb-4">In onze shop staan in principe de volgende betaalmethoden tot uw beschikking: Creditcard, PayPal, iDEAL, Bancontact.</p>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-50 pt-8 md:pt-12 pb-8 border-t border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6 md:gap-4 mb-8">
+            <p class="text-slate-400 text-xs md:text-sm font-medium text-center md:text-left">© 2025 MachoMacho — Alle rechten voorbehouden.</p>
+            <div class="flex flex-wrap justify-center gap-4 md:gap-8 text-xs md:text-sm font-medium text-slate-500">
+                <a href="#impressum" class="hover:text-blue-700 transition-colors">Colofon</a>
+                <a href="#privacy" class="hover:text-blue-700 transition-colors">Privacybeleid</a>
+                <a href="#terms" class="hover:text-blue-700 transition-colors">Algemene Voorwaarden</a>
+            </div>
+        </div>
+
+        <div class="max-w-5xl mx-auto px-4 text-center border-t border-slate-200 pt-6">
+            <p class="text-[9px] md:text-[10px] text-slate-400 leading-relaxed max-w-3xl mx-auto uppercase tracking-wide opacity-60 hover:opacity-100 transition-opacity cursor-default px-2">
+                <strong>Disclaimer:</strong> De resultaten kunnen van persoon tot persoon verschillen. Dit product is geen vervanging voor een evenwichtige voeding of professioneel medisch advies. Raadpleeg bij gezondheidsklachten een arts.
+            </p>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script>
+        // Inicializa os ícones
+        lucide.createIcons();
+
+        // --- ROTEAMENTO SIMPLES (SPA) ---
+        function handleRouting() {
+            const hash = window.location.hash;
+            const homeSection = document.getElementById('home-section');
+            const impressumSection = document.getElementById('impressum-section');
+            const privacySection = document.getElementById('privacy-section');
+            const termsSection = document.getElementById('terms-section');
+
+            // Esconde todos primeiro
+            homeSection.classList.add('hidden-section');
+            impressumSection.classList.add('hidden-section');
+            privacySection.classList.add('hidden-section');
+            termsSection.classList.add('hidden-section');
+
+            window.scrollTo(0, 0);
+
+            if (hash === '#impressum') {
+                impressumSection.classList.remove('hidden-section');
+            } else if (hash === '#privacy') {
+                privacySection.classList.remove('hidden-section');
+            } else if (hash === '#terms') {
+                termsSection.classList.remove('hidden-section');
+            } else {
+                // Default: Home
+                homeSection.classList.remove('hidden-section');
+            }
+        }
+
+        // Escuta mudanças na URL
+        window.addEventListener('hashchange', handleRouting);
+        // Roda no carregamento inicial
+        handleRouting();
+
+
+        // --- LÓGICA DE SELEÇÃO DE PAÍS ---
+        const countryButtons = document.querySelectorAll('.country-btn');
+        
+        countryButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove estilo ativo de todos
+                countryButtons.forEach(b => {
+                    b.classList.remove('bg-slate-900', 'border-slate-900', 'text-white', 'shadow-lg', 'scale-[1.01]', 'md:scale-[1.02]');
+                    b.classList.add('bg-white', 'border-slate-200', 'text-slate-600', 'hover:border-slate-300', 'hover:bg-slate-50');
+                    // Esconde o checkmark
+                    b.querySelector('.check-icon').classList.add('hidden');
+                });
+
+                // Adiciona estilo ativo ao clicado
+                btn.classList.remove('bg-white', 'border-slate-200', 'text-slate-600', 'hover:border-slate-300', 'hover:bg-slate-50');
+                btn.classList.add('bg-slate-900', 'border-slate-900', 'text-white', 'shadow-lg', 'scale-[1.01]', 'md:scale-[1.02]');
+                // Mostra o checkmark
+                btn.querySelector('.check-icon').classList.remove('hidden');
+            });
+        });
+
+    </script>
+
+</body>
+</html>
